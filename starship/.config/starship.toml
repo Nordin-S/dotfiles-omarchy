@@ -1,0 +1,376 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# =============================================================================
+# GLOBAL LAYOUT & SEQUENCING
+# =============================================================================
+add_newline = true
+command_timeout = 200
+
+# Combined core prompt layout with popular language engines
+format = """
+$directory\
+$git_branch\
+$git_status \
+$package\
+$golang\
+$nodejs\
+$rust\
+$python\
+$bun\
+$nix_shell\
+$character"""
+
+# =============================================================================
+# YOUR PRESERVED STYLING
+# =============================================================================
+[character]
+error_symbol = "[✗](bold cyan) "
+success_symbol = "[❯](bold cyan) "
+
+[directory]
+truncation_length = 2
+truncation_symbol = "…/"
+repo_root_style = "bold cyan"
+repo_root_format = "[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) "
+read_only = "   " # Merged from Nerd Font preset
+
+[git_branch]
+symbol = " "       # Merged from Nerd Font preset
+format = "[$symbol$branch]($style) "
+style = "italic cyan"
+
+[git_status]
+format     = '[$all_status]($style)'
+style      = "cyan"
+ahead      = "⇡${count} "
+diverged   = "⇕⇡${ahead_count}⇣${behind_count} "
+behind     = "⇣${count} "
+conflicted = " "
+up_to_date = " "
+untracked  = "? "
+modified   = " "
+stashed    = ""
+staged     = ""
+renamed    = ""
+deleted    = ""
+
+# =============================================================================
+# NERD FONT PRESET + "NO VERSION" FORMAT OVERRIDES
+# =============================================================================
+[nodejs]
+symbol = " "
+style = "bold green"
+format = "[$symbol]($style)"
+
+[rust]
+symbol = "   "        # Updated to Preset Font Glyph
+style = "bold orange"
+format = "[$symbol]($style)"
+
+[python]
+symbol = " "        # Updated to Preset Font Glyph
+style = "bold yellow"
+format = "[$symbol]($style)"
+
+[bun]
+symbol = " "        # Updated to Preset Font Glyph
+style = "bold xterm_211"
+format = "[$symbol]($style)"
+
+[golang]
+symbol = " "
+style = "bold cyan"
+format = "[$symbol]($style)"
+
+[package]
+symbol = "   "
+style = "bold 208"
+format = "[$symbol]($style)"
+
+[nix_shell]
+symbol = " "
+style = "bold blue"
+format = "[$symbol]($style)"
+
+# =============================================================================
+# THE REMAINING NERD FONT PRESET DICTIONARIES
+# =============================================================================
+[aws]
+symbol = " "
+
+[azure]
+symbol = " "
+
+[battery]
+full_symbol = "   "
+charging_symbol = "   "
+discharging_symbol = "   "
+unknown_symbol = "   "
+empty_symbol = "   "
+
+[buf]
+symbol = " "
+
+[c]
+symbol = " "
+
+[cpp]
+symbol = " "
+
+[cmake]
+symbol = " "
+
+[cobol]
+symbol = " "
+
+[conda]
+symbol = " "
+
+[container]
+symbol = " "
+
+[crystal]
+symbol = " "
+
+[dart]
+symbol = " "
+
+[deno]
+symbol = " "
+
+[direnv]
+symbol = " "
+
+[docker_context]
+symbol = " "
+
+[dotnet]
+symbol = " "
+
+[elixir]
+symbol = " "
+
+[elm]
+symbol = " "
+
+[erlang]
+symbol = " "
+
+[fennel]
+symbol = " "
+
+[fortran]
+symbol = " "
+
+[fossil_branch]
+symbol = " "
+
+[gcloud]
+symbol = "   "
+
+[gleam]
+symbol = " "
+
+[git_commit]
+tag_symbol = '  '
+
+[gradle]
+symbol = " "
+
+[guix_shell]
+symbol = " "
+
+[haskell]
+symbol = " "
+
+[haxe]
+symbol = " "
+
+[helm]
+symbol = " "
+
+[hg_branch]
+symbol = " "
+
+[hostname]
+ssh_symbol = " "
+
+[java]
+symbol = " "
+
+[julia]
+symbol = " "
+
+[kotlin]
+symbol = " "
+
+[kubernetes]
+symbol = "   "
+
+[lua]
+symbol = " "
+
+[maven]
+symbol = " "
+
+[memory_usage]
+symbol = "   "
+
+[meson]
+symbol = "   "
+
+[mojo]
+symbol = "   "
+
+[nats]
+symbol = " "
+
+[netns]
+symbol = "   "
+
+[nim]
+symbol = " "
+
+[ocaml]
+symbol = " "
+
+[odin]
+symbol = "   "
+
+[opa]
+symbol = " "
+
+[openstack]
+symbol = " "
+
+[perl]
+symbol = " "
+
+[php]
+symbol = " "
+
+[pijul_channel]
+symbol = " "
+
+[pixi]
+symbol = "   "
+
+[pulumi]
+symbol = " "
+
+[purescript]
+symbol = " "
+
+[raku]
+symbol = "   "
+
+[red]
+symbol = "   "
+
+[rlang]
+symbol = "   "
+
+[ruby]
+symbol = " "
+
+[scala]
+symbol = " "
+
+[shlvl]
+symbol = "   "
+
+[singularity]
+symbol = " "
+
+[solidity]
+symbol = " "
+
+[spack]
+symbol = " "
+
+[status]
+symbol = " "
+
+[sudo]
+symbol = " "
+
+[swift]
+symbol = " "
+
+[terraform]
+symbol = " "
+
+[vlang]
+symbol = " "
+
+[typst]
+symbol = " "
+
+[vagrant]
+symbol = " "
+
+[xmake]
+symbol = " "
+
+[zig]
+symbol = " "
+
+[os.symbols]
+AIX = " "
+AlmaLinux = " "
+Alpaquita = " "
+Alpine = " "
+ALTLinux = " "
+Amazon = " "
+Android = " "
+AOSC = " "
+Arch = " "
+Artix = " "
+Bluefin = " "
+CachyOS = " "
+CentOS = " "
+Debian = " "
+DragonFly = " "
+Elementary = " "
+Emscripten = " "
+EndeavourOS = " "
+Fedora = " "
+FreeBSD = " "
+Garuda = " "
+Gentoo = " "
+HardenedBSD = "   "
+Illumos = " "
+InstantOS = " "
+Ios = "   "
+Kali = " "
+Linux = " "
+Mabox = " "
+Macos = " "
+Manjaro = " "
+Mariner = " "
+MidnightBSD = " "
+Mint = " "
+NetBSD = " "
+NixOS = " "
+Nobara = " "
+OpenBSD = " "
+OpenCloudOS = " "
+openEuler = " "
+openSUSE = " "
+OracleLinux = "   "
+PikaOS = " "
+Pop = " "
+Raspbian = " "
+Redhat = "   "
+RedHatEnterprise = "   "
+Redox = "   "
+RockyLinux = " "
+Solus = " "
+SUSE = " "
+Ubuntu = " "
+Ultramarine = " "
+Unknown = " "
+Uos = " "
+Void = " "
+Windows = "   "
+Zorin = " "

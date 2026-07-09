@@ -1,0 +1,1 @@
+/home/naqstt/.config/omarchy/current/theme/neovim.lua

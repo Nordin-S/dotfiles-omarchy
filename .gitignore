@@ -1,0 +1,13 @@
+# Unique Application Blocks
+fish/.config/fish/fish_history
+nvim/.config/nvim/.git/
+nvim/.config/nvim/lazy-lock.json
+
+# Shell & Runcom Caches
+.uv/
+.wrangler/
+
+# System and Editor Clutter
+.DS_Store
+*.swp
+*~
